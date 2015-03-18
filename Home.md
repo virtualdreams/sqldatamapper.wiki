@@ -1,7 +1,7 @@
 # Schnellstart
 
 ```csharp
-use SqlDataMapper;
+using SqlDataMapper;
 
 namespace Demo
 {
@@ -22,10 +22,10 @@ namespace Demo
             var _context = _config.CreateContext();
 
             // create a query from configuration
-            var _query = _config.CreateQuery("getSome");
+            var _query = _config.CreateQuery("getAllItems");
             
             // run the query on context
-            var _result = _context.QueryForList<Data>(_query);
+            var _result = _context.QueryForObjectList<Data>(_query);
         }
     }
 }
