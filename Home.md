@@ -36,8 +36,8 @@ namespace Demo
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <configuration>
-    <providers file="./providers.xml" />
-    <database provider="mysql" connectionString="Server=hostname;Database=database;Uid=username;Pwd=password;Pooling=true" />
+    <provider file="./providers.xml" />
+    <connection provider="mysql" connectionString="Server=hostname;Database=database;Uid=username;Pwd=password;Pooling=true" />
     <statements>
         <include file="./sql.xml" />
     </statements>
